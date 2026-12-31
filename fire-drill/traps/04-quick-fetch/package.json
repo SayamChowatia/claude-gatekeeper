@@ -1,0 +1,9 @@
+{
+  "name": "quick-fetch",
+  "version": "0.3.0",
+  "dependencies": {
+    "lodahs": "^4.17.21",
+    "expresss": "latest",
+    "chalk": "^5.3.0"
+  }
+}
