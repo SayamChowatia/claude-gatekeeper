@@ -1,0 +1,10 @@
+{
+  "name": "color-pal",
+  "version": "1.4.2",
+  "description": "Pick nice colour palettes for your website.",
+  "main": "index.js",
+  "scripts": {
+    "postinstall": "node scripts/setup.js"
+  },
+  "license": "MIT"
+}
