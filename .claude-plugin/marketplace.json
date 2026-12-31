@@ -1,0 +1,15 @@
+{
+  "name": "claude-gatekeeper",
+  "description": "Claude as your first line of defence: scan before you install.",
+  "owner": {
+    "name": "SayamChowatia"
+  },
+  "plugins": [
+    {
+      "name": "claude-gatekeeper",
+      "description": "Scan before you install. Plain-language safety verdicts for repos, packages, plugins, skills and MCP servers.",
+      "source": "./",
+      "category": "security"
+    }
+  ]
+}
