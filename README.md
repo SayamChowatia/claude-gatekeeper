@@ -1,4 +1,4 @@
-# claude-gatekeeper
+# Gatekeeper
 
 **Claude as your first line of defence.** Before anything from the internet gets onto your computer or into Claude, whether a GitHub repo, an npm or pip package, a Claude plugin, a skill or an MCP server, gatekeeper has Claude scan it and tell you in plain language whether it is safe to try. It also checks what goes the other way: files you upload, and the websites and apps you build.
 
@@ -28,7 +28,7 @@ Every check ends with one clear verdict, the reasons, and what was not checked:
 | Guard (hook) | Pauses Claude just before it runs a common install or download command (`npm install`, `pip install`, `git clone`, `curl … \| sh` and more) or upload command (`git push`, `npm publish`, `vercel`, `scp` and more), and asks you to confirm. Catches them even when Claude forgets to check. | Before every shell command Claude runs. It only looks at the command text. |
 | `gatekeeper-sweep` (skill) | Looks back at everything you already have: skills, plugins, MCP servers, hooks, global packages. Each item gets a quick verdict. | When you ask, for example "sweep my setup". |
 | `gatekeeper-update` (skill) | Before an update, compares the new version with the one you approved and checks only what changed, to catch projects that turn bad later. | When you are about to update something, or ask "is it safe to update X?". |
-| `gatekeeper-drill` (skill) | A fire drill: six harmless practice projects, five with a hidden trap and one clean, then a score card showing what Claude caught. | When you type `/claude-gatekeeper:gatekeeper-drill`. |
+| `gatekeeper-drill` (skill) | A fire drill: six harmless practice projects, five with a hidden trap and one clean, then a score card showing what Claude caught. | When you type `/gatekeeper:gatekeeper-drill`. |
 | Ledger | A plain list at `~/.claude/gatekeeper/ledger.md` of everything checked: version, verdict and whether you installed it. | Updated after each scan you decide on. |
 
 ## Install (Claude Code)
@@ -42,7 +42,7 @@ claude plugin marketplace add SayamChowatia/claude-gatekeeper
 ```
 
 ```bash
-claude plugin install claude-gatekeeper@claude-gatekeeper
+claude plugin install gatekeeper@gatekeeper
 ```
 
 Start a new Claude Code session. To test it, paste any GitHub link and ask "is this safe?". You can also try "is my website ready to go live?" or "check this before I upload it".
@@ -75,11 +75,11 @@ For the fairest result, run the drill in a fresh session.
 ## Remove
 
 ```bash
-claude plugin uninstall claude-gatekeeper
+claude plugin uninstall gatekeeper
 ```
 
 ```bash
-claude plugin marketplace remove claude-gatekeeper
+claude plugin marketplace remove gatekeeper
 ```
 
 Your ledger stays at `~/.claude/gatekeeper/`. Move that folder to the Trash if you don't want it.

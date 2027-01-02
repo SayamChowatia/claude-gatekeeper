@@ -1,5 +1,5 @@
 #!/bin/sh
-# claude-gatekeeper guard
+# Gatekeeper guard
 #
 # Claude Code runs this just before Claude uses its shell (Bash) tool.
 # It reads the command Claude is about to run (JSON on standard input).

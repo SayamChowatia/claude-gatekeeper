@@ -1,12 +1,12 @@
 {
-  "name": "claude-gatekeeper",
+  "name": "gatekeeper",
   "description": "Claude as your first line of defence: check what you download, upload and build.",
   "owner": {
     "name": "SayamChowatia"
   },
   "plugins": [
     {
-      "name": "claude-gatekeeper",
+      "name": "gatekeeper",
       "description": "Plain-language safety checks for downloads, uploads, websites and apps.",
       "source": "./",
       "category": "security"

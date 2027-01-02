@@ -1,5 +1,5 @@
 {
-  "name": "claude-gatekeeper",
+  "name": "gatekeeper",
   "version": "0.2.0",
   "description": "Claude as your first line of defence: scans what you download, checks what you upload, and reviews the websites and apps you build. Also checks what you already have, watches updates, and runs a fire drill to prove it works. Plain-language verdicts.",
   "author": {
