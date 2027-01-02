@@ -1,7 +1,7 @@
 {
   "name": "claude-gatekeeper",
-  "version": "0.1.0",
-  "description": "Claude as your first line of defence: scans any repo, package, plugin, skill or MCP server before it is installed, checks what you already have, watches updates, and runs a fire drill to prove it works. Plain-language verdicts.",
+  "version": "0.2.0",
+  "description": "Claude as your first line of defence: scans what you download, checks what you upload, and reviews the websites and apps you build. Also checks what you already have, watches updates, and runs a fire drill to prove it works. Plain-language verdicts.",
   "author": {
     "name": "SayamChowatia",
     "url": "https://github.com/SayamChowatia"
@@ -13,7 +13,9 @@
     "prompt-injection",
     "skills",
     "plugins",
-    "mcp"
+    "mcp",
+    "website-security",
+    "app-security"
   ],
   "homepage": "https://github.com/SayamChowatia/claude-gatekeeper",
   "repository": "https://github.com/SayamChowatia/claude-gatekeeper"
